@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Şifreleme Algoritmaları</title>
+
+  <!-- Stil dosyası ve yazı tipi bağlantısı -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Üst başlık bölümü -->
+  <header>
+    <div class="container">
+      <h1>Şifreleme Algoritmaları Öğrenme Platformu</h1>
+      <p>Farklı şifreleme algoritmalarını deneyimleme ve öğrenme aracı</p>
+    </div>
+  </header>
+
+  <!-- Ana içerik bölümü -->
+  <main class="container">
+
+    <!-- Sekme (tab) düğmeleri -->
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="encryption">Şifreleme</button>
+      <button class="tab-btn" data-tab="about">Algoritmalar Hakkında</button>
+    </div>
+
+    <!-- Şifreleme sekmesinin içeriği -->
+    <div class="tab-content active" id="encryption">
+
+      <!-- Algoritma seçme bölümü -->
+      <div class="algorithm-selection">
+        <h2>Algoritma Seçimi</h2>
+
+        <div class="algorithm-groups">
+
+          <!-- Klasik algoritmaların listeleneceği bölüm -->
+          <div class="algorithm-group">
+            <h3>Klasik Şifreleme Algoritmaları</h3>
+            <div id="classicalAlgorithms" class="algorithms-list">
+              <!-- JS ile dinamik olarak klasik algoritmalar buraya eklenecek -->
+            </div>
+          </div>
+
+          <!-- Modern algoritmaların listeleneceği bölüm -->
+          <div class="algorithm-group">
+            <h3>Modern Şifreleme Algoritmaları</h3>
+            <div id="modernAlgorithms" class="algorithms-list">
+              <!-- JS ile dinamik olarak modern algoritmalar buraya eklenecek -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Şifreleme işleminin yapıldığı form bölümü -->
+      <div class="encryption-form">
+        <h2>İşlem Paneli</h2>
+
+        <!-- Seçilen algoritma bilgisi -->
+        <div class="selected-algorithm">
+          <h3>Seçilen Algoritma: <span id="selectedAlgorithmName">Seçim yapınız</span></h3>
+          <p id="algorithmDescription">Lütfen bir şifreleme algoritması seçiniz.</p>
+        </div>
+
+        <!-- Anahtar girişi -->
+        <div class="form-group">
+          <label for="key">Anahtar:</label>
+          <input type="text" id="key" placeholder="Şifreleme anahtarını giriniz" required>
+          <p id="keyHelp" class="help-text"></p> <!-- Algoritma türüne göre bilgi verilecek -->
+        </div>
+
+        <!-- Şifrelenecek ya da çözülecek metnin girişi -->
+        <div class="form-group">
+          <label for="inputText">Girdi Metni:</label>
+          <textarea id="inputText" placeholder="Şifrelenecek veya çözülecek metni giriniz" required></textarea>
+        </div>
+
+        <!-- İşlem butonları -->
+        <div class="actions">
+          <button id="encryptBtn">Şifrele</button>
+          <button id="decryptBtn">Çöz</button>
+          <button id="clearBtn">Temizle</button>
+        </div>
+
+        <!-- Sonuç çıktısı -->
+        <div class="form-group">
+          <label for="outputText">Sonuç:</label>
+          <textarea id="outputText" readonly></textarea> <!-- Sonuç metni burada görüntülenir -->
+        </div>
+      </div>
+    </div>
+
+    <!-- "Hakkında" sekmesinin içeriği -->
+    <div class="tab-content" id="about">
+      <div class="info-section">
+        <h2>Şifreleme Algoritmaları Hakkında</h2>
+
+        <div class="algo-info-container">
+
+          <!-- Klasik algoritma açıklamaları -->
+          <div class="algo-category">
+            <h3>Klasik Algoritmalar</h3>
+
+            <div class="algo-info">
+              <h4>Caesar Şifrelemesi</h4>
+              <p>Caesar şifrelemesi, her harfi belirli sayıda kaydırarak yapılan basit bir şifreleme tekniğidir.</p>
+              <p><strong>Örnek:</strong> "MERHABA" → "PHUKDED"</p>
+            </div>
+
+            <div class="algo-info">
+              <h4>Vigenère Şifrelemesi</h4>
+              <p>Bir anahtar kelimeye bağlı olarak çoklu alfabelerle harf kaydırması yapan bir şifreleme türüdür.</p>
+            </div>
+          </div>
+
+          <!-- Modern algoritma açıklamaları -->
+          <div class="algo-category">
+            <h3>Modern Algoritmalar</h3>
+
+            <div class="algo-info">
+              <h4>AES (Advanced Encryption Standard)</h4>
+              <p>Güçlü ve hızlı bir simetrik şifreleme algoritmasıdır, yaygın olarak kullanılır.</p>
+            </div>
+
+            <div class="algo-info">
+              <h4>DES (Data Encryption Standard)</h4>
+              <p>Tarihi önemi olan ancak günümüzde zayıf kabul edilen bir blok şifreleme algoritmasıdır.</p>
+            </div>
+
+            <div class="algo-info">
+              <h4>RC4</h4>
+              <p>Bir zamanlar yaygın kullanılan bir akış şifreleme algoritması, günümüzde güvenli değildir.</p>
+            </div>
+
+            <div class="algo-info">
+              <h4>Rabbit</h4>
+              <p>Yüksek hızlı, modern bir akış şifreleme algoritmasıdır.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Alt bilgi (footer) -->
+  <footer>
+    <div class="container">
+      <p>Şifreleme Algoritmaları Öğrenme Platformu &copy; 2025</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript dosyası bağlantısı -->
+  <script src="js/app.js"></script>
+</body>
+</html>

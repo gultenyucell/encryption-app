@@ -1,0 +1,21 @@
+{
+  "name": "encryption-learning-app-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for the encryption learning application",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=8080 --host=localhost",
+    "dev": "live-server --port=8080 --host=localhost"
+  },
+  "keywords": [
+    "encryption",
+    "cryptography",
+    "education",
+    "frontend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
